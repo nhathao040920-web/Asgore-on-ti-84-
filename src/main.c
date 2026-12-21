@@ -451,7 +451,9 @@ int main(void) {
                 break;
         }
 
-        memcpy(g_prev_kb, kb_Data, sizeof(g_prev_kb));
+        for (uint8_t i = 0; i < 8; i++) {
+    g_prev_kb[i] = kb_Data[i];
+}
         render_frame();
         gfx_SwapDraw();
 
